@@ -10,8 +10,8 @@ graph LR
 ```
 
 ```bash
-git clone https://github.com/WsNodeX/ember && cd ember
-python examples/fit_linear.py   # recovered: y = 3.000 * x + 2.002
+pip install git+https://github.com/WsNodeX/ember.git   # zero deps
+git clone https://github.com/WsNodeX/ember && cd ember && python examples/fit_linear.py   # y = 3.000 * x + 2.002
 ```
 
 Tensor autograd · Linear/ReLU/Softmax · MSE/CrossEntropy · SGD · DataLoader. Backward passes are gradient-checked, 60 tests, and `benchmark.py` measures the honest ~110x gap to NumPy.
