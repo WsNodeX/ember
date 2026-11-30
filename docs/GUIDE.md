@@ -52,13 +52,19 @@ python examples/xor_mlp.py
 
 ```text
 epoch    0  loss=0.8014
+epoch  300  loss=0.1080
+epoch  600  loss=0.0317
+epoch  900  loss=0.0171
+epoch 1200  loss=0.0114
 epoch 1499  loss=0.0085
 
 XOR predictions:
   [0, 0] -> class 0 (truth 0)
   [0, 1] -> class 1 (truth 1)
   [1, 0] -> class 1 (truth 1)
-  [1, 1] -> class 0 (truth 0)accuracy: 4/4
+  [1, 1] -> class 0 (truth 0)
+
+accuracy: 4/4
 ```
 
 ## Why this exists
