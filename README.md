@@ -6,7 +6,7 @@
 
 ```mermaid
 graph LR
-  T[Tensor] --> L[loss] --> G[grad] --> T
+  A[math: stdlib] --> B[Tensor+ops: autograd] --> C[nn: layers+loss] --> D[train: SGD+DataLoader]
 ```
 
 ```bash
@@ -14,6 +14,6 @@ pip install git+https://github.com/WsNodeX/ember.git   # zero deps
 git clone https://github.com/WsNodeX/ember && cd ember && python examples/fit_linear.py   # y = 3.000 * x + 2.002
 ```
 
-Tensor autograd · Linear/ReLU/Softmax · MSE/CrossEntropy · SGD · DataLoader. Backward passes are gradient-checked, 60 tests, and `benchmark.py` measures the honest ~110x gap to NumPy.
+Every backward pass is gradient-checked; 60 tests pass. `benchmark.py` measures the honest ~110x gap to NumPy.
 
 [Run it in a browser](https://wsnodex.github.io/ember/) · [Full guide](docs/GUIDE.md) · MIT
