@@ -50,6 +50,8 @@ XOR needs a hidden layer and a non-linearity:
 python examples/xor_mlp.py
 ```
 
+Real output from `python examples/xor_mlp.py` (Python 3.13.0, Windows):
+
 ```text
 epoch    0  loss=0.8014
 epoch  300  loss=0.1080
