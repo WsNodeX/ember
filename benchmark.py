@@ -123,9 +123,11 @@ def main():
     print()
     print(f"{'engine':<10} {'time':>10} {'final loss':>12}")
     print(f"{'ember':<10} {ember_time:>9.2f}s {ember_loss:>12.6f}")
-    print(f"{'numpy':<10} {numpy_time:>9.2f}s {numpy_loss:>12.6f}")
+    print(f"{'numpy':<10} {numpy_time*1000:>8.1f}ms {numpy_loss:>12.6f}")
     print()
     print(f"speed-up  : numpy is {ember_time / numpy_time:.0f}x faster on this workload")
+    print("numpy time is sub-millisecond, so this ratio varies run to run;")
+    print("the final loss column is the reproducible part.")
     print("both engines start from identical weights; final losses should")
     print("match to within floating-point noise.")
 

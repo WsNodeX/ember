@@ -14,6 +14,6 @@ pip install git+https://github.com/WsNodeX/ember.git   # zero deps
 git clone https://github.com/WsNodeX/ember && cd ember && python examples/fit_linear.py   # y = 3.000 * x + 2.002
 ```
 
-Every backward pass is gradient-checked; 60 tests pass. `benchmark.py` measures the honest ~110x gap to NumPy.
+Every backward pass is gradient-checked; 60 tests pass. `benchmark.py` shows a ~100x gap to NumPy that varies by machine, with identical final loss.
 
 [Run it in a browser](https://wsnodex.github.io/ember/) · [Full guide](docs/GUIDE.md) · MIT

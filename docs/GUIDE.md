@@ -115,15 +115,16 @@ weights, identical data, identical updates — and times them. Real output
 (Python 3.13.0, NumPy 2.2.5):
 
 ```text
-engine     time   final loss
-ember      0.64s     0.057455
-numpy      0.01s     0.057455
+engine           time   final loss
+ember           0.52s     0.057455
+numpy           4.7ms     0.057455
 ```
 
-NumPy is ~110× faster here, and that gap is the honest price of pure-Python
-loops. The part that matters is the loss column: both engines reach the same
-value to six decimal places, because they are running the same math. NumPy is
-only needed for the baseline column — Ember itself installs nothing.
+NumPy finishes in a few milliseconds, so the speed-up lands around 100× but
+jitters from run to run and from machine to machine — don't read too much into
+that number. The reproducible part is the loss column: both engines reach the
+same value to six decimal places, because they run the same math. NumPy is only
+needed for the baseline column — Ember itself installs nothing.
 
 ## Browser demo
 
