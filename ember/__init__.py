@@ -34,7 +34,7 @@ from .nn import (
 from .optim import SGD
 from .data import TensorDataset, DataLoader
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 __all__ = [
     "Tensor", "ops", "array",
