@@ -22,7 +22,7 @@ If it is a bug in a code path, a failing test is worth more than a paragraph.
 4. Run the suite and make sure it passes:
 
    ```bash
-   python -m pytest -q
+   python -m unittest discover -s tests
    ```
 
 ## Code style
