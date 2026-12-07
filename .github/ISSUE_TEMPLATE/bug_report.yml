@@ -36,10 +36,10 @@ body:
     attributes:
       label: Version
       description: The release tag, or the commit you are on.
-      placeholder: v1.0.0
+      placeholder: v1.1.1
   - type: input
     id: runtime
     attributes:
       label: Runtime
-      description: Python or JDK version, and OS.
+      description: Python version and OS.
       placeholder: Python 3.11 on Ubuntu 24.04
