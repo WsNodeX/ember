@@ -12,6 +12,21 @@ on nothing but the Python standard library. Written to be read end to end.
 - Every op's forward math and its backward rule live in the same file, next to
   each other, in plain Python.
 
+## Install
+
+One command, zero runtime dependencies:
+
+```bash
+pip install git+https://github.com/WsNodeX/ember.git
+```
+
+Or run the linear fit inside a container — CI builds and runs this exact
+`Dockerfile` on every push:
+
+```bash
+docker build -t ember . && docker run --rm ember
+```
+
 ## Quick start
 
 ```bash

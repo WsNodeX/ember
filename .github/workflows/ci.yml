@@ -25,3 +25,12 @@ jobs:
         run: python examples/fit_linear.py
       - name: Run example smoke (xor_mlp)
         run: python examples/xor_mlp.py
+
+  docker:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t ember-smoke .
+      - name: Run example in container
+        run: docker run --rm ember-smoke
